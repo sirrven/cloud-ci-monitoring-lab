@@ -24,6 +24,11 @@ jobs:
       - name: Run application
         run: python app.py
 
+      - name: Echo Build Message
+        run: echo "Build started successfully!"
+      - name: Developer Name  
+        run: echo "Configured by Sirrven"
+
       # Step 4: Optional: Echo success message
       - name: Build Success
         run: echo "CI Pipeline executed successfully!"
